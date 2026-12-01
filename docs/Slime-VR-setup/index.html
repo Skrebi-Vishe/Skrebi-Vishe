@@ -22,11 +22,11 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://skrebi-vishe.github.io/Skrebi-Vishe/Slime-VR-setup/zh/">
 <link rel="alternate" hreflang="x-default" href="https://skrebi-vishe.github.io/Skrebi-Vishe/Slime-VR-setup/en/">
 <script>try{var t=localStorage.getItem("slimevr-guide-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
-<link rel="stylesheet" href="css/style.css?v=099f8cee">
+<link rel="stylesheet" href="css/style.css?v=21f8e63f">
 <meta name="guide-stats-api" content="https://slimevr-guide-stats.zombatii63.workers.dev">
 <meta name="guide-turnstile-sitekey" content="0x4AAAAAAGBGNd4fstNTYg4G">
 <script>(function(){var K="slimevr-guide-lang",H={"ru": "./", "en": "en/", "uk": "uk/", "de": "de/", "es": "es/", "fr": "fr/", "pl": "pl/", "pt-BR": "pt-br/", "ja": "ja/", "zh-Hans": "zh/"},R=[["ru", "^(ru|be|kk)(-|$)"], ["uk", "^(uk)(-|$)"], ["de", "^(de)(-|$)"], ["es", "^(es)(-|$)"], ["fr", "^(fr)(-|$)"], ["pl", "^(pl)(-|$)"], ["pt-BR", "^(pt)(-|$)"], ["ja", "^(ja)(-|$)"], ["zh-Hans", "^(zh)(-|$)"], ["en", "^(en)(-|$)"]];document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a){try{localStorage.setItem(K,a.getAttribute("data-setlang"));}catch(x){}}});var c=null;try{c=localStorage.getItem(K);}catch(x){}if(c&&H[c])return;var want=null;{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ls.length&&!want;i++){var v=String(ls[i]).toLowerCase();for(var j=0;j<R.length;j++){if(new RegExp(R[j][1]).test(v)){want=R[j][0];break;}}}}want=want||"en";if(want!=="ru")location.replace(H[want]+location.hash);})();</script>
-<script>window.GUIDE_VERSION="4c5ea608cb";(function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
+<script>window.GUIDE_VERSION="30ae5b3470";(function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
@@ -56,6 +56,7 @@
   <div class="toc-foot">
     <div class="toc-progress"><div class="tp-bar"><span id="tp-fill"></span></div><span id="tp-text">Выполнено 0 из 10</span></div>
     <div class="toc-actions"><a href="#top" class="toc-top">↑ Наверх</a><button type="button" class="toc-reset" id="toc-reset">Сбросить отметки</button></div>
+    <a class="sw-mini" href="#slimewrist"><img style="--ar:auto 34/34" src="img/slimewrist.png" alt="" width="34" height="34"><span><b>SlimeWrist</b><small>Панель трекеров на руке в VR</small></span></a>
   </div>
 </aside>
 <button type="button" class="toc-fab" id="toc-fab" aria-controls="toc" aria-expanded="false"><span class="fab-step" id="fab-step">Шаги</span><span class="fab-done" id="fab-done" hidden></span><span class="fab-ico" aria-hidden="true">☰</span></button>
@@ -621,6 +622,15 @@
   <div class="step-finish"><div><b>Проверьте результат</b><p>После подтверждения аватар повторяет движения корпуса и ног.</p></div><button type="button" class="done-toggle" data-done="s10" aria-pressed="false"><span class="dt-box" aria-hidden="true"></span><span class="dt-label">Шаг выполнен</span></button></div>
 </section>
 
+<aside class="sw-promo" id="slimewrist" aria-labelledby="sw-h">
+  <img style="--ar:auto 72/72" class="sw-logo" src="img/slimewrist.png" alt="Логотип SlimeWrist" width="72" height="72">
+  <div class="sw-body">
+    <h2 id="sw-h">Трекеры настроены. Дальше поможет SlimeWrist</h2>
+    <p>Моё приложение для SlimeVR: выводит информацию о трекерах на панель на запястье в VR — прогрев, температуру и заряд, предупреждает о низком заряде и потере связи и позволяет делать сбросы без снятия шлема.</p>
+    <div class="sw-actions"><a class="btn-link sw-dl" href="https://github.com/Skrebi-Vishe" target="_blank" rel="noopener">Скачать SlimeWrist</a><span class="sw-note">Windows · SteamVR · бесплатно</span></div>
+  </div>
+</aside>
+
 <!-- ПЕРЕД ИГРОЙ -->
 <section class="step" id="every">
   <div class="step-head"><div class="num">▶</div><div><h2>Каждый раз перед игрой</h2><p>Только в таком порядке</p></div></div>
@@ -636,6 +646,7 @@
   </ol>
   <figure class="reference-shot wide-shot" data-zoom="Главный экран SlimeVR"><img style="--ar:auto 1400/566" src="img/ru/sv-home.webp" alt="Главный экран SlimeVR: кнопки «Полный сброс», «Горизонтальный сброс», Body и Feet над списком трекеров" width="1400" height="566" loading="lazy"><figcaption><strong>Главный экран SlimeVR.</strong> Слева сверху «Полный сброс» и «Горизонтальный сброс». Справа калибровка крепления: «Body» для тела и «Feet» для стоп.</figcaption></figure>
   <div class="tip"><b>Во время игры</b><p>Если ноги или корпус постепенно «уехали» в сторону, встаньте ровно и сделайте <strong>горизонтальный сброс</strong> (Yaw Reset). Для IMU‑трекеров это нормально. Удобно назначить на него сочетание клавиш в настройках SlimeVR.</p></div>
+  <div class="tip sw-tip"><b>Удобнее со SlimeWrist</b><p>Готовность, прогрев и заряд каждого трекера видны на панели на руке — <a href="#slimewrist">подробнее о приложении</a>.</p></div>
 </section>
 
 <!-- ПРОБЛЕМЫ -->
@@ -653,7 +664,7 @@
   </details>
   <details>
     <summary>Трекер в Wi‑Fi, но не появляется в SlimeVR</summary>
-    <div><p>Запущен ли только один SlimeVR? Разрешите SlimeVR в брандмауэре Windows для частных и общественных сетей (в папке SlimeVR есть файл <code>firewall.bat</code>, запустите его от имени администратора). Сделайте сеть «частной» и включите сетевое обнаружение. </p></div>
+    <div><p>Запущен ли только один SlimeVR? Разрешите SlimeVR в брандмауэре Windows для частных и общественных сетей (в папке SlimeVR есть файл <code>firewall.bat</code>, запустите его от имени администратора). Сделайте сеть «частной» и включите сетевое обнаружение.</p></div>
   </details>
   <details>
     <summary>В консоли ошибка датчика: «failed to initialize» или «No I2C devices found»</summary>

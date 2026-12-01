@@ -1,27 +1,27 @@
 /* Одна колонка-инструкция: шаги по порядку, у каждого шага крупный номер; тёплый цвет = нагрев, сиреневый = SlimeVR */
 :root{
-  --bg:#f4f3f8; --surface:#ffffff; --ink:#1c1a26; --muted:#5b576d;
-  --accent:#6f43cf; --accent-soft:#ece5fb; --warm:#c8621a; --warm-soft:#fbeadc;
-  --cold:#2a7bbf; --line:#dedbe8; --ok:#2f8a57; --bad:#c23b3b;
-  --mount-bg:#100b1d; --mount-fill:#211333; --mount-line:#3d205c; --mount-glow:#c27bff; --mount-text:#faf7ff;
+  --bg:#f3f6fa; --surface:#ffffff; --ink:#141b27; --muted:#55627a;
+  --accent:#1f84b8; --accent-soft:#e1f1fa; --warm:#b5771f; --warm-soft:#fbf0dc;
+  --cold:#2f6fbf; --line:#d9e0ea; --ok:#2a9a71; --bad:#c94a4f;
+  --mount-bg:#0b1018; --mount-fill:#16202e; --mount-line:#2a3b52; --mount-glow:#71c8f2; --mount-text:#f6f8fc;
   --display:"Unbounded", "Arial Black", system-ui, sans-serif;
   --body:"Onest", "Segoe UI", system-ui, -apple-system, sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#13111a; --surface:#1c1925; --ink:#ece9f5; --muted:#a6a1b9;
-    --accent:#b393ff; --accent-soft:#2a2240; --warm:#f2a04a; --warm-soft:#33241a;
-    --cold:#6db3ec; --line:#2e2a3c; --ok:#5fc68b; --bad:#ef7a7a;
-    --mount-bg:#100b1d; --mount-fill:#211333; --mount-line:#3d205c; --mount-glow:#c27bff; --mount-text:#faf7ff;
+    --bg:#111722; --surface:#1d2633; --ink:#e3eaf4; --muted:#a1afc2;
+    --accent:#71c8f2; --accent-soft:#1c3346; --warm:#f0c17a; --warm-soft:#33291c;
+    --cold:#82bbff; --line:#303a4b; --ok:#71ddb4; --bad:#f49598;
+    --mount-bg:#0b1018; --mount-fill:#16202e; --mount-line:#2a3b52; --mount-glow:#71c8f2; --mount-text:#f6f8fc;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#13111a; --surface:#1c1925; --ink:#ece9f5; --muted:#a6a1b9;
-  --accent:#b393ff; --accent-soft:#2a2240; --warm:#f2a04a; --warm-soft:#33241a;
-  --cold:#6db3ec; --line:#2e2a3c; --ok:#5fc68b; --bad:#ef7a7a;
-  --mount-bg:#100b1d; --mount-fill:#211333; --mount-line:#3d205c; --mount-glow:#c27bff; --mount-text:#faf7ff;
+  --bg:#111722; --surface:#1d2633; --ink:#e3eaf4; --muted:#a1afc2;
+  --accent:#71c8f2; --accent-soft:#1c3346; --warm:#f0c17a; --warm-soft:#33291c;
+  --cold:#82bbff; --line:#303a4b; --ok:#71ddb4; --bad:#f49598;
+  --mount-bg:#0b1018; --mount-fill:#16202e; --mount-line:#2a3b52; --mount-glow:#71c8f2; --mount-text:#f6f8fc;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -631,3 +631,16 @@ details.lang-menu>summary::after,details.lang-menu[open]>summary::after{content:
 .lang-menu .lang-code{display:none}
 @media (max-width:420px){.lang-menu .lang-name{display:none}.lang-menu .lang-code{display:inline}}
 @media (prefers-reduced-motion:reduce){.lang-menu .lang-chev{transition:none}}
+/* SlimeWrist: блок о приложении (после шага 10), подсказка и карточка в оглавлении */
+.sw-promo{display:flex;gap:24px;align-items:center;margin:12px 0 40px;padding:28px 30px;border-radius:22px;background:linear-gradient(135deg,var(--accent-soft),var(--surface) 65%);border:1px solid var(--line)}
+.sw-logo{width:72px;height:72px;flex:none;object-fit:contain}
+.sw-body{display:grid;gap:12px;min-width:0}
+.sw-body h2{margin:0;font-family:var(--display);font-size:clamp(22px,2.4vw,28px);line-height:1.2}
+.sw-body p{margin:0;color:var(--muted);line-height:1.6}
+.sw-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px}
+.sw-note{font-size:14px;color:var(--muted)}
+.sw-mini{display:flex;align-items:center;gap:12px;margin-top:18px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--accent-soft);color:var(--ink);text-decoration:none}
+.sw-mini img{width:34px;height:34px;object-fit:contain}
+.sw-mini span{display:grid;gap:2px}.sw-mini small{color:var(--muted);font-size:12px}
+.sw-mini:hover{border-color:var(--accent)}
+@media (max-width:640px){.sw-promo{flex-direction:column;align-items:flex-start;padding:22px}.sw-logo{width:56px;height:56px}}
