@@ -26,7 +26,7 @@
 <meta name="guide-stats-api" content="https://slimevr-guide-stats.zombatii63.workers.dev">
 <meta name="guide-turnstile-sitekey" content="0x4AAAAAAGBGNd4fstNTYg4G">
 <script>(function(){var K="slimevr-guide-lang",H={"ru": "../", "en": "../en/", "uk": "../uk/", "de": "../de/", "es": "../es/", "fr": "../fr/", "pl": "../pl/", "pt-BR": "../pt-br/", "ja": "../ja/", "zh-Hans": "../zh/"},R=[["ru", "^(ru|be|kk)(-|$)"], ["uk", "^(uk)(-|$)"], ["de", "^(de)(-|$)"], ["es", "^(es)(-|$)"], ["fr", "^(fr)(-|$)"], ["pl", "^(pl)(-|$)"], ["pt-BR", "^(pt)(-|$)"], ["ja", "^(ja)(-|$)"], ["zh-Hans", "^(zh)(-|$)"], ["en", "^(en)(-|$)"]];document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a){try{localStorage.setItem(K,a.getAttribute("data-setlang"));}catch(x){}}});var c=null;try{c=localStorage.getItem(K);}catch(x){}if(c&&H[c])return;var want=null;{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ls.length&&!want;i++){var v=String(ls[i]).toLowerCase();for(var j=0;j<R.length;j++){if(new RegExp(R[j][1]).test(v)){want=R[j][0];break;}}}}want=want||"en";if(want!=="uk")location.replace(H[want]+location.hash);})();</script>
-<script>window.GUIDE_VERSION="30ae5b3470";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
+<script>window.GUIDE_VERSION="3028332e19";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
@@ -605,6 +605,7 @@
     <li><span>Там само вимкніть <strong>«Use Legacy IK Solving»</strong>. Нижче, у блоці <strong>«Calibration &amp; Debug»</strong>, вимкніть <strong>«Legacy Calibration»</strong> і встановіть <strong>«Calibration Range»</strong> на <strong>0,20 м</strong>. IK — розрахунок положення суглобів аватара.</span></li>
     <li><span>Відкрийте швидке меню і на стартовій панелі (Launch Pad) натисніть <strong>«Calibrate»</strong> унизу (калібрування всього тіла). Станьте як аватар, дивіться прямо і підтвердіть обома курками на контролерах.</span></li>
   </ol>
+  <div class="tip" id="proportions-check"><b>Перевірте зріст і пропорції</b><p>У SlimeVR відкрийте <strong>Settings</strong> → <strong>Utilities</strong> → <strong>VRChat Config Warnings</strong>. У рядку <strong>User Real Height</strong> рекомендоване й поточне значення мають збігатися або відрізнятися не більш ніж на 1 см. Якщо на сторінці є інші попередження, виправте їх у VRChat.</p><p>Потім у VRChat подивіться на ноги. Трекери колін і стоп мають бути на своїх місцях. Горизонтальні лінії осей трекерів стоп мають бути видно трохи вище підлоги: не в підлозі й не високо над нею. Лінії видно, коли увімкнено <strong>Display Calibration Visuals</strong> у блоці «Calibration &amp; Debug».</p><p>Стопи йдуть у підлогу або висять над нею — налаштуйте пропорції заново. У SlimeVR відкрийте <strong>Body Proportions</strong> і розрахуйте зріст автоматично або введіть його вручну. Потім знову виміряйте зріст у VRChat і відкалібруйтеся.</p></div>
   <div class="reference-block" id="vrchat-screens">
     <h3>Де це у VRChat</h3>
     <p>Натисніть на знімок, щоб роздивитися його великим. На знімках налаштування ще не змінені: виставляйте значення за списком вище.</p>
@@ -690,7 +691,7 @@
   </details>
   <details>
     <summary>Стопи провалюються в підлогу або ковзають</summary>
-    <div><p>Перекалібруйте підлогу (крок 7) і перевірте, що зріст однаковий у SlimeVR і в грі. У налаштуваннях SlimeVR увімкніть «Skating correction» і «Floor clip». Потім заново пройдіть автоматичне калібрування.</p></div>
+    <div><p>Перекалібруйте підлогу (крок 7) і перевірте, що зріст однаковий у SlimeVR і в грі. У налаштуваннях SlimeVR увімкніть «Skating correction» і «Floor clip». Потім заново пройдіть автоматичне калібрування. <a href="#proportions-check">Як перевірити</a>.</p></div>
   </details>
   <details>
     <summary>Стопи повернуті неправильно</summary>
@@ -698,7 +699,7 @@
   </details>
   <details>
     <summary>Аватар у VRChat ширяє над підлогою</summary>
-    <div><p>Заново налаштуйте ігрову зону і підлогу в шоломі та перевірте, що зріст збігається в SlimeVR і VRChat. На Quest вимкніть режим «Use in a lying position» (використання лежачи).</p></div>
+    <div><p>Заново налаштуйте ігрову зону і підлогу в шоломі та перевірте, що зріст збігається в SlimeVR і VRChat. На Quest вимкніть режим «Use in a lying position» (використання лежачи). <a href="#proportions-check">Як перевірити</a>.</p></div>
   </details>
   <details>
     <summary>Трекери падали або вони старі</summary>

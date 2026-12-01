@@ -26,7 +26,7 @@
 <meta name="guide-stats-api" content="https://slimevr-guide-stats.zombatii63.workers.dev">
 <meta name="guide-turnstile-sitekey" content="0x4AAAAAAGBGNd4fstNTYg4G">
 <script>(function(){var K="slimevr-guide-lang",H={"ru": "../", "en": "../en/", "uk": "../uk/", "de": "../de/", "es": "../es/", "fr": "../fr/", "pl": "../pl/", "pt-BR": "../pt-br/", "ja": "../ja/", "zh-Hans": "../zh/"},R=[["ru", "^(ru|be|kk)(-|$)"], ["uk", "^(uk)(-|$)"], ["de", "^(de)(-|$)"], ["es", "^(es)(-|$)"], ["fr", "^(fr)(-|$)"], ["pl", "^(pl)(-|$)"], ["pt-BR", "^(pt)(-|$)"], ["ja", "^(ja)(-|$)"], ["zh-Hans", "^(zh)(-|$)"], ["en", "^(en)(-|$)"]];document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a){try{localStorage.setItem(K,a.getAttribute("data-setlang"));}catch(x){}}});var c=null;try{c=localStorage.getItem(K);}catch(x){}if(c&&H[c])return;var want=null;{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ls.length&&!want;i++){var v=String(ls[i]).toLowerCase();for(var j=0;j<R.length;j++){if(new RegExp(R[j][1]).test(v)){want=R[j][0];break;}}}}want=want||"en";if(want!=="fr")location.replace(H[want]+location.hash);})();</script>
-<script>window.GUIDE_VERSION="30ae5b3470";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
+<script>window.GUIDE_VERSION="3028332e19";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
@@ -605,6 +605,7 @@
     <li><span>Sur la même page, désactivez <strong>« Use Legacy IK Solving »</strong>. Plus bas, sous <strong>« Calibration &amp; Debug »</strong>, désactivez <strong>« Legacy Calibration »</strong> et réglez <strong>« Calibration Range »</strong> sur <strong>0,20 m</strong>. L'IK désigne le calcul de la position des articulations de l'avatar.</span></li>
     <li><span>Ouvrez le menu rapide et, sur le Launch Pad, appuyez sur <strong>« Calibrate »</strong> en bas (calibration du corps entier). Placez-vous comme l'avatar, regardez devant vous et validez avec les deux gâchettes des manettes.</span></li>
   </ol>
+  <div class="tip" id="proportions-check"><b>Vérifiez votre taille et vos proportions</b><p>Dans SlimeVR, ouvrez <strong>Settings</strong> → <strong>Utilities</strong> → <strong>VRChat Config Warnings</strong>. Sur la ligne <strong>User Real Height</strong>, la valeur recommandée et la valeur actuelle doivent être identiques ou différer de 1 cm au plus. Si la page affiche d’autres avertissements, corrigez-les dans VRChat.</p><p>Regardez ensuite vos jambes dans VRChat. Les trackers des genoux et des pieds doivent être à leur place. Les lignes d’axe horizontales des trackers de pieds doivent apparaître juste au-dessus du sol : ni dedans, ni haut au-dessus. Les lignes sont visibles quand <strong>Display Calibration Visuals</strong> est activé dans « Calibration &amp; Debug ».</p><p>Les pieds s’enfoncent dans le sol ou flottent au-dessus ? Refaites les proportions. Dans SlimeVR, ouvrez <strong>Body Proportions</strong> et calculez votre taille automatiquement ou saisissez-la à la main. Mesurez ensuite à nouveau votre taille dans VRChat et recalibrez.</p></div>
   <div class="reference-block" id="vrchat-screens">
     <h3>Où le trouver dans VRChat</h3>
     <p>Cliquez sur une capture pour la voir de près. Sur les captures, les réglages ne sont pas encore modifiés : utilisez les valeurs de la liste ci-dessus.</p>
@@ -690,7 +691,7 @@
   </details>
   <details>
     <summary>Les pieds s'enfoncent dans le sol ou glissent</summary>
-    <div><p>Recalibrez le sol (étape 7) et vérifiez que votre taille est la même dans SlimeVR et dans le jeu. Dans les réglages de SlimeVR, activez « Skating correction » et « Floor clip ». Refaites ensuite la calibration automatique.</p></div>
+    <div><p>Recalibrez le sol (étape 7) et vérifiez que votre taille est la même dans SlimeVR et dans le jeu. Dans les réglages de SlimeVR, activez « Skating correction » et « Floor clip ». Refaites ensuite la calibration automatique. <a href="#proportions-check">Comment vérifier</a>.</p></div>
   </details>
   <details>
     <summary>Les pieds sont mal orientés</summary>
@@ -698,7 +699,7 @@
   </details>
   <details>
     <summary>L'avatar dans VRChat flotte au-dessus du sol</summary>
-    <div><p>Refaites la configuration de la zone de jeu et du sol dans le casque, et vérifiez que la taille est la même dans SlimeVR et dans VRChat. Sur Quest, désactivez « Use in a lying position » (utilisation en position allongée).</p></div>
+    <div><p>Refaites la configuration de la zone de jeu et du sol dans le casque, et vérifiez que la taille est la même dans SlimeVR et dans VRChat. Sur Quest, désactivez « Use in a lying position » (utilisation en position allongée). <a href="#proportions-check">Comment vérifier</a>.</p></div>
   </details>
   <details>
     <summary>Les trackers sont tombés ou sont anciens</summary>

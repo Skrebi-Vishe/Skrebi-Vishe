@@ -26,7 +26,7 @@
 <meta name="guide-stats-api" content="https://slimevr-guide-stats.zombatii63.workers.dev">
 <meta name="guide-turnstile-sitekey" content="0x4AAAAAAGBGNd4fstNTYg4G">
 <script>(function(){var K="slimevr-guide-lang",H={"ru": "../", "en": "../en/", "uk": "../uk/", "de": "../de/", "es": "../es/", "fr": "../fr/", "pl": "../pl/", "pt-BR": "../pt-br/", "ja": "../ja/", "zh-Hans": "../zh/"},R=[["ru", "^(ru|be|kk)(-|$)"], ["uk", "^(uk)(-|$)"], ["de", "^(de)(-|$)"], ["es", "^(es)(-|$)"], ["fr", "^(fr)(-|$)"], ["pl", "^(pl)(-|$)"], ["pt-BR", "^(pt)(-|$)"], ["ja", "^(ja)(-|$)"], ["zh-Hans", "^(zh)(-|$)"], ["en", "^(en)(-|$)"]];document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a){try{localStorage.setItem(K,a.getAttribute("data-setlang"));}catch(x){}}});var c=null;try{c=localStorage.getItem(K);}catch(x){}if(c&&H[c])return;var want=null;{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ls.length&&!want;i++){var v=String(ls[i]).toLowerCase();for(var j=0;j<R.length;j++){if(new RegExp(R[j][1]).test(v)){want=R[j][0];break;}}}}want=want||"en";if(want!=="ja")location.replace(H[want]+location.hash);})();</script>
-<script>window.GUIDE_VERSION="30ae5b3470";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
+<script>window.GUIDE_VERSION="3028332e19";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
@@ -605,6 +605,7 @@
     <li><span>同じページで<strong>「Use Legacy IK Solving」</strong>をオフにします。さらに下の<strong>「Calibration &amp; Debug」</strong>で<strong>「Legacy Calibration」</strong>をオフにし、<strong>「Calibration Range」</strong>を<strong>0.20 m</strong>にします。IKとは、アバターの関節の位置を計算することです。</span></li>
     <li><span>クイックメニューを開き、Launch Padの下にある<strong>「Calibrate」</strong>（フルボディキャリブレーション）を押します。アバターと同じ姿勢で立ち、前を見て、両方のコントローラーのトリガーで確定します。</span></li>
   </ol>
+  <div class="tip" id="proportions-check"><b>身長とプロポーションを確認する</b><p>SlimeVRで<strong>Settings</strong> → <strong>Utilities</strong> → <strong>VRChat Config Warnings</strong>を開きます。<strong>User Real Height</strong>の行で、推奨値と現在の値が一致しているか、差が1 cm以内であることを確認します。ほかの警告が表示されている場合は、VRChatで直してください。</p><p>次にVRChatで自分の脚を見ます。膝と足のトラッカーが正しい位置にあるはずです。足のトラッカーの水平な軸の線は、床のすぐ上に見えるのが正常です。床に埋まっていたり、床から高く浮いていたりしてはいけません。線は「Calibration &amp; Debug」の<strong>Display Calibration Visuals</strong>がオンのときに表示されます。</p><p>足が床に沈む、または床から浮いている場合は、プロポーションを設定し直します。SlimeVRで<strong>Body Proportions</strong>を開き、身長を自動で計算するか手動で入力します。そのあとVRChatで身長を測り直し、もう一度キャリブレーションします。</p></div>
   <div class="reference-block" id="vrchat-screens">
     <h3>VRChatでの場所</h3>
     <p>スクリーンショットをクリックすると拡大して見られます。スクリーンショットの設定はまだ変更していない状態です。値は上のリストのとおりに設定してください。</p>
@@ -690,7 +691,7 @@
   </details>
   <details>
     <summary>足が床に沈む、または滑る</summary>
-    <div><p>床のキャリブレーションをやり直し（ステップ7）、SlimeVRとゲームで身長が同じか確認します。SlimeVRの設定で「Skating correction」と「Floor clip」をオンにします。そのあと自動キャリブレーションをやり直してください。</p></div>
+    <div><p>床のキャリブレーションをやり直し（ステップ7）、SlimeVRとゲームで身長が同じか確認します。SlimeVRの設定で「Skating correction」と「Floor clip」をオンにします。そのあと自動キャリブレーションをやり直してください。（<a href="#proportions-check">確認方法</a>）</p></div>
   </details>
   <details>
     <summary>足の向きがおかしい</summary>
@@ -698,7 +699,7 @@
   </details>
   <details>
     <summary>VRChatでアバターが床から浮いている</summary>
-    <div><p>ヘッドセットでプレイエリアと床を設定し直し、SlimeVRとVRChatで身長が一致しているか確認します。Questでは「Use in a lying position」（寝た姿勢で使用）をオフにしてください。</p></div>
+    <div><p>ヘッドセットでプレイエリアと床を設定し直し、SlimeVRとVRChatで身長が一致しているか確認します。Questでは「Use in a lying position」（寝た姿勢で使用）をオフにしてください。（<a href="#proportions-check">確認方法</a>）</p></div>
   </details>
   <details>
     <summary>トラッカーを落とした、または古い</summary>

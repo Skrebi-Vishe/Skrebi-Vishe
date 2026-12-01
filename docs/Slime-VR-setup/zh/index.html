@@ -26,7 +26,7 @@
 <meta name="guide-stats-api" content="https://slimevr-guide-stats.zombatii63.workers.dev">
 <meta name="guide-turnstile-sitekey" content="0x4AAAAAAGBGNd4fstNTYg4G">
 <script>(function(){var K="slimevr-guide-lang",H={"ru": "../", "en": "../en/", "uk": "../uk/", "de": "../de/", "es": "../es/", "fr": "../fr/", "pl": "../pl/", "pt-BR": "../pt-br/", "ja": "../ja/", "zh-Hans": "../zh/"},R=[["ru", "^(ru|be|kk)(-|$)"], ["uk", "^(uk)(-|$)"], ["de", "^(de)(-|$)"], ["es", "^(es)(-|$)"], ["fr", "^(fr)(-|$)"], ["pl", "^(pl)(-|$)"], ["pt-BR", "^(pt)(-|$)"], ["ja", "^(ja)(-|$)"], ["zh-Hans", "^(zh)(-|$)"], ["en", "^(en)(-|$)"]];document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a){try{localStorage.setItem(K,a.getAttribute("data-setlang"));}catch(x){}}});var c=null;try{c=localStorage.getItem(K);}catch(x){}if(c&&H[c])return;var want=null;{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ls.length&&!want;i++){var v=String(ls[i]).toLowerCase();for(var j=0;j<R.length;j++){if(new RegExp(R[j][1]).test(v)){want=R[j][0];break;}}}}want=want||"en";if(want!=="zh-Hans")location.replace(H[want]+location.hash);})();</script>
-<script>window.GUIDE_VERSION="30ae5b3470";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
+<script>window.GUIDE_VERSION="3028332e19";(function(){try{fetch("../version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
@@ -605,6 +605,7 @@
     <li><span>在同一页面关闭 <strong>“Use Legacy IK Solving”</strong>。再往下，在 <strong>“Calibration &amp; Debug”</strong> 中关闭 <strong>“Legacy Calibration”</strong>，并把 <strong>“Calibration Range”</strong> 设为 <strong>0.20 m</strong>。IK 指的是计算虚拟形象各关节的位置。</span></li>
     <li><span>打开快捷菜单，在 Launch Pad 底部按下 <strong>“Calibrate”</strong>（全身校准）。按照虚拟形象的姿势站好，目视前方，用两个控制器的扳机键确认。</span></li>
   </ol>
+  <div class="tip" id="proportions-check"><b>检查身高和身体比例</b><p>在 SlimeVR 中打开 <strong>Settings</strong> → <strong>Utilities</strong> → <strong>VRChat Config Warnings</strong>。在 <strong>User Real Height</strong> 一行中，推荐值和当前值应当一致，或相差不超过 1 cm。如果页面上还有其他警告，请在 VRChat 中修正。</p><p>然后在 VRChat 中看看你的腿。膝盖和脚部追踪器应当在正确的位置。脚部追踪器的水平轴线应当出现在地面稍上方：既不在地面以下，也不高高悬空。在“Calibration &amp; Debug”中打开 <strong>Display Calibration Visuals</strong> 后可以看到这些线。</p><p>脚陷进地面或悬在地面上方时，请重新设置身体比例。在 SlimeVR 中打开 <strong>Body Proportions</strong>，自动计算身高或手动输入身高。然后在 VRChat 中重新测量身高并重新校准。</p></div>
   <div class="reference-block" id="vrchat-screens">
     <h3>在 VRChat 中的位置</h3>
     <p>点击截图可放大查看。截图中的设置尚未修改：请使用上面列表中的值。</p>
@@ -690,7 +691,7 @@
   </details>
   <details>
     <summary>脚陷进地面或打滑</summary>
-    <div><p>重新校准地面（第 7 步），并检查 SlimeVR 和游戏中的身高是否一致。在 SlimeVR 设置中开启“Skating correction”和“Floor clip”。然后重新进行自动校准。</p></div>
+    <div><p>重新校准地面（第 7 步），并检查 SlimeVR 和游戏中的身高是否一致。在 SlimeVR 设置中开启“Skating correction”和“Floor clip”。然后重新进行自动校准。（<a href="#proportions-check">检查方法</a>）</p></div>
   </details>
   <details>
     <summary>脚的朝向不对</summary>
@@ -698,7 +699,7 @@
   </details>
   <details>
     <summary>VRChat 中虚拟形象浮在地面上方</summary>
-    <div><p>在头显中重新设置游玩区域和地面，并检查 SlimeVR 和 VRChat 中的身高是否一致。在 Quest 上，关闭“Use in a lying position”（躺姿使用）。</p></div>
+    <div><p>在头显中重新设置游玩区域和地面，并检查 SlimeVR 和 VRChat 中的身高是否一致。在 Quest 上，关闭“Use in a lying position”（躺姿使用）。（<a href="#proportions-check">检查方法</a>）</p></div>
   </details>
   <details>
     <summary>追踪器摔过或比较旧</summary>

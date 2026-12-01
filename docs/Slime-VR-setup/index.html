@@ -26,7 +26,7 @@
 <meta name="guide-stats-api" content="https://slimevr-guide-stats.zombatii63.workers.dev">
 <meta name="guide-turnstile-sitekey" content="0x4AAAAAAGBGNd4fstNTYg4G">
 <script>(function(){var K="slimevr-guide-lang",H={"ru": "./", "en": "en/", "uk": "uk/", "de": "de/", "es": "es/", "fr": "fr/", "pl": "pl/", "pt-BR": "pt-br/", "ja": "ja/", "zh-Hans": "zh/"},R=[["ru", "^(ru|be|kk)(-|$)"], ["uk", "^(uk)(-|$)"], ["de", "^(de)(-|$)"], ["es", "^(es)(-|$)"], ["fr", "^(fr)(-|$)"], ["pl", "^(pl)(-|$)"], ["pt-BR", "^(pt)(-|$)"], ["ja", "^(ja)(-|$)"], ["zh-Hans", "^(zh)(-|$)"], ["en", "^(en)(-|$)"]];document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-setlang]");if(a){try{localStorage.setItem(K,a.getAttribute("data-setlang"));}catch(x){}}});var c=null;try{c=localStorage.getItem(K);}catch(x){}if(c&&H[c])return;var want=null;{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<ls.length&&!want;i++){var v=String(ls[i]).toLowerCase();for(var j=0;j<R.length;j++){if(new RegExp(R[j][1]).test(v)){want=R[j][0];break;}}}}want=want||"en";if(want!=="ru")location.replace(H[want]+location.hash);})();</script>
-<script>window.GUIDE_VERSION="30ae5b3470";(function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
+<script>window.GUIDE_VERSION="3028332e19";(function(){try{fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){if(!j||!j.v||j.v===window.GUIDE_VERSION)return;var k="guide-reloaded-"+j.v;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1");}catch(e){}fetch(location.pathname,{cache:"reload"}).then(function(){location.reload();},function(){location.reload();});})["catch"](function(){});}catch(e){}})();</script>
 </head>
 <body>
 <div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
@@ -607,6 +607,7 @@
     <li><span>Там же выключите <strong>«Использовать старую версию IK»</strong> (Use Legacy IK Solving). Ниже, в блоке <strong>«Калибровка и отладка»</strong> (Calibration &amp; Debug), выключите <strong>«Старый метод калибровки»</strong> (Legacy Calibration) и поставьте <strong>«Расстояние калибровки»</strong> (Calibration Range) на <strong>0,20 м</strong>. IK — расчёт положения суставов аватара.</span></li>
     <li><span>Откройте быстрое меню и на стартовой панели нажмите <strong>«Калибровать»</strong> (Calibrate) внизу. Встаньте как аватар, смотрите прямо и подтвердите обоими курками на контроллерах.</span></li>
   </ol>
+  <div class="tip" id="proportions-check"><b>Проверьте рост и пропорции</b><p>В SlimeVR откройте <strong>«Настройки»</strong> → <strong>«Утилиты»</strong> → <strong>VRChat Config Warnings</strong> (предупреждения о настройках VRChat). В строке <strong>User Real Height</strong> рекомендуемое и текущее значения должны совпадать или отличаться не больше чем на 1 см. Если там есть другие предупреждения, исправьте их в VRChat.</p><p>Затем в VRChat посмотрите на ноги. Трекеры колен и стоп должны стоять на своих местах. Горизонтальные линии осей у трекеров стоп должны быть видны чуть выше пола: не в полу и не высоко над ним. Линии видно, когда включено <strong>Display Calibration Visuals</strong> в блоке «Калибровка и отладка».</p><p>Стопы уходят в пол или висят над ним — заново настройте пропорции. В SlimeVR откройте <strong>«Пропорции тела»</strong> и рассчитайте рост автоматически или введите его вручную. Потом снова измерьте рост в VRChat и откалибруйтесь.</p></div>
   <div class="reference-block" id="vrchat-screens">
     <h3>Где это в VRChat</h3>
     <p>Нажмите на снимок, чтобы рассмотреть его крупно. На снимках настройки ещё не изменены: выставляйте значения по списку выше.</p>
@@ -627,7 +628,7 @@
   <div class="sw-body">
     <h2 id="sw-h">Трекеры настроены. Дальше поможет SlimeWrist</h2>
     <p>Моё приложение для SlimeVR: выводит информацию о трекерах на панель на запястье в VR — прогрев, температуру и заряд, предупреждает о низком заряде и потере связи и позволяет делать сбросы без снятия шлема.</p>
-    <div class="sw-actions"><a class="btn-link sw-dl" href="https://github.com/Skrebi-Vishe" target="_blank" rel="noopener">Скачать SlimeWrist</a><span class="sw-note">Windows · SteamVR · бесплатно</span></div>
+    <div class="sw-actions"><a class="btn-link sw-dl" href="https://github.com/Skrebi-Vishe/SlimeWrist/releases/latest" target="_blank" rel="noopener">Скачать SlimeWrist</a><span class="sw-note">Windows · SteamVR · бесплатно</span></div>
   </div>
 </aside>
 
@@ -702,7 +703,7 @@
   </details>
   <details>
     <summary>Ноги проваливаются в пол или скользят</summary>
-    <div><p>Заново откалибруйте пол (шаг 7) и проверьте, что рост указан одинаково в SlimeVR и в игре. В настройках SlimeVR включите «Коррекцию скольжения» (Skating correction) и «Пол» (Floor clip). Затем снова пройдите автоматическую калибровку.</p></div>
+    <div><p>Заново откалибруйте пол (шаг 7) и проверьте, что рост указан одинаково в SlimeVR и в игре (<a href="#proportions-check">как проверить</a>). В настройках SlimeVR включите «Коррекцию скольжения» (Skating correction) и «Пол» (Floor clip). Затем снова пройдите автоматическую калибровку.</p></div>
   </details>
   <details>
     <summary>Стопы повёрнуты неправильно</summary>
@@ -710,7 +711,7 @@
   </details>
   <details>
     <summary>Аватар в VRChat парит над полом</summary>
-    <div><p>Заново настройте зону и пол в шлеме, проверьте, что рост совпадает в SlimeVR и VRChat. На Quest выключите режим «Использовать лёжа» (Use in a lying position).</p></div>
+    <div><p>Заново настройте зону и пол в шлеме, проверьте, что рост совпадает в SlimeVR и VRChat (<a href="#proportions-check">как проверить</a>). На Quest выключите режим «Использовать лёжа» (Use in a lying position).</p></div>
   </details>
   <details>
     <summary>Трекеры падали или куплены давно</summary>
